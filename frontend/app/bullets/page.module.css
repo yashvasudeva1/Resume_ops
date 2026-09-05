@@ -1,0 +1,148 @@
+/* ══════════════════════════════════════════════════
+   Bullet Critique - page.module.css
+   app/bullets/page.module.css
+   ══════════════════════════════════════════════════ */
+
+.main {
+  margin-left: 240px;
+}
+
+/* ── Page Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-7);
+}
+
+/* ── State Boxes (loading / error / no-file) ── */
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  text-align: center;
+  padding: var(--space-8);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Results wrapper ── */
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* ── Summary stat bar ── */
+.summaryBar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 100px;
+  box-shadow: var(--shadow-sm);
+  align-self: flex-start;
+}
+
+/* ── Card Stack ── */
+.cardStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* ── Bullet Card ── */
+.bulletCard {
+  border-left: 4px solid var(--color-border);
+  padding: var(--space-6);
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.bulletCard:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateX(2px);
+}
+
+/* ── Score Header (badge + bullet preview) ── */
+.scoreHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.scoreBadge {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  font-size: 15px;
+}
+
+.bulletPreview {
+  flex: 1;
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.55;
+  padding-top: 4px;
+  margin: 0;
+}
+
+/* ── Section blocks (original / diagnosis / rewrite) ── */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+/* ── Original Box (grey) ── */
+.originalBox {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: var(--space-4) var(--space-5);
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.6;
+}
+
+/* ── Diagnosis text ── */
+.diagnosisText {
+  font-size: 14px;
+  line-height: 1.6;
+  padding: var(--space-2) 0;
+  /* color is applied via global text-warning class */
+}
+
+/* ── Rewrite Box (green-tinted) ── */
+.rewriteBox {
+  background: var(--color-success-bg);
+  border: 1px solid rgba(46, 125, 50, 0.2);
+  border-radius: 6px;
+  padding: var(--space-4) var(--space-5);
+  font-size: 14px;
+  color: var(--color-success);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+
+  .scoreHeader {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,145 @@
+.main {
+  margin-left: 240px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-7);
+}
+
+.uploadZone {
+  margin-bottom: var(--space-7);
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Score Section */
+.scoreSection {
+  margin-bottom: var(--space-7);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.scoreOverview {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+}
+
+.scoreLeft {
+  display: flex;
+  flex-direction: column;
+}
+
+.scoreBig {
+  font-family: var(--font-headline);
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  margin: var(--space-3) 0;
+}
+
+.scoreOutOf {
+  font-size: 28px;
+  opacity: 0.6;
+}
+
+.scoreRight {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.fixList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.fixItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+}
+
+.fixNum {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-headline);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+/* Tools Grid */
+.toolsSection {
+  margin-top: var(--space-2);
+}
+
+.toolsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.toolCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  text-decoration: none;
+  transition: all var(--transition-base) !important;
+  cursor: pointer;
+}
+
+.toolCard:hover {
+  transform: translateX(4px);
+  border-color: var(--color-primary) !important;
+}
+
+.toolIcon {
+  font-size: 24px !important;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.toolLabel {
+  font-family: var(--font-headline);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.toolDesc {
+  font-size: 12px;
+  color: var(--color-on-surface-muted);
+  margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+  .scoreOverview {
+    grid-template-columns: 1fr;
+  }
+  .toolsGrid {
+    grid-template-columns: 1fr;
+  }
+}

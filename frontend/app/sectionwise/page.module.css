@@ -1,0 +1,151 @@
+/* ══════════════════════════════════════════════════
+   Section Audit - page.module.css
+   app/sectionwise/page.module.css
+   ══════════════════════════════════════════════════ */
+
+.main {
+  margin-left: 240px;
+}
+
+/* ── Page Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-7);
+}
+
+/* ── State Boxes (loading / error / no-file) ── */
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  text-align: center;
+  padding: var(--space-8);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* ── Results wrapper ── */
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-7);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* ── Detected Sections Chips ── */
+.chipsSection {
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.chipsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+/* ── Card Stack ── */
+.cardStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+/* ── Section Card ── */
+.sectionCard {
+  border-left: 4px solid var(--color-border);
+  padding: var(--space-6);
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.sectionCard:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateX(2px);
+}
+
+/* ── Score Header (name + badge) ── */
+.scoreHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.sectionName {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  flex: 1;
+}
+
+.scoreBadge {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  font-size: 16px;
+}
+
+/* ── Progress Wrapper ── */
+.progressWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+
+.progressWrapper .progress-bar {
+  flex: 1;
+}
+
+.progressLabel {
+  font-family: var(--font-headline);
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+  min-width: 44px;
+  text-align: right;
+}
+
+/* ── Feedback blocks (weaknesses / suggestions) ── */
+.feedbackBlock {
+  margin-top: var(--space-2);
+}
+
+/* ── Weakness / Suggestion List ── */
+.weaknessList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.weaknessItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+
+  .scoreHeader {
+    flex-wrap: wrap;
+  }
+}

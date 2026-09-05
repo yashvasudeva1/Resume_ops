@@ -1,0 +1,67 @@
+% CareerDojo - Modern Technical
+% ATS-safe single-column LaTeX resume starter.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.1em,noitemsep,topsep=2pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+
+\newcommand{\resumeItem}[1]{\item #1}
+\newcommand{\resumeSubheading}[4]{
+  \textbf{#1} \hfill #2\\
+  \textit{#3} \hfill \textit{#4}\\[-2pt]
+}
+\newcommand{\resumeProject}[2]{
+  \textbf{#1} \hfill #2\\[-2pt]
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{YOUR NAME}}\\
+    City, Country \quad | \quad
+    \href{mailto:you@example.com}{you@example.com} \quad | \quad
+    \href{https://linkedin.com/in/username}{LinkedIn} \quad | \quad
+    \href{https://github.com/username}{GitHub}
+\end{center}
+
+\section*{Summary}
+One or two lines describing your strongest professional signal and target direction.
+
+\section*{Technical Skills}
+\textbf{Languages:} Python, Java, C++, JavaScript\\
+\textbf{Frameworks:} FastAPI, React, Django\\
+\textbf{Tools:} Git, Docker, PostgreSQL, AWS
+
+\section*{Experience}
+\resumeSubheading
+{Company Name}{Jan 2025 -- Present}
+{Software Engineer}{City, Country}
+\begin{itemize}
+  \resumeItem{Built X that improved Y by Z\%.}
+  \resumeItem{Automated X for N users / services, reducing Y by Z hours per week.}
+\end{itemize}
+
+\section*{Projects}
+\resumeProject{Project Name}{2025}
+\begin{itemize}
+  \resumeItem{Built X using A/B/C; achieved measurable result Y.}
+\end{itemize}
+
+\section*{Education}
+\resumeSubheading
+{University Name}{2022 -- 2026}
+{B.Tech. in Computer Science}{City, Country}
+
+\section*{Achievements}
+\begin{itemize}
+  \resumeItem{Achievement with rank, scale, or measurable outcome.}
+\end{itemize}
+
+\end{document}

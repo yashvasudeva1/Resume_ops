@@ -1,0 +1,216 @@
+/* ── Profile Page ── */
+
+.main {
+  margin-left: 240px;
+}
+
+.header {
+  margin-bottom: var(--space-7);
+}
+
+/* ── State Boxes (loading / error / no-resume) ── */
+.stateBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-12) var(--space-8);
+  min-height: 280px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ── Two-column profile grid ── */
+.profileGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Items that should span both columns */
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+/* ── Individual section card ── */
+.profileCard {
+  /* inherits .card .card-accent */
+  display: flex;
+  flex-direction: column;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* ── Contact rows ── */
+.contactRows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.contactRow {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.contactLabel {
+  font-family: var(--font-headline);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-on-surface-muted);
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+.contactValue {
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  word-break: break-all;
+}
+
+.contactLink {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contactLink:hover {
+  color: var(--color-primary-soft);
+}
+
+/* ── Skills tag cloud ── */
+.tagsWrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* ── Experience timeline ── */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.timelineItem {
+  padding-left: var(--space-5);
+  border-left: 3px solid var(--color-primary);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.timelineHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.timelineRole {
+  font-family: var(--font-headline);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.timelineCompany {
+  font-size: 13px;
+  color: var(--color-on-surface-muted);
+  margin-top: 2px;
+}
+
+.durationTag {
+  flex-shrink: 0;
+}
+
+.bulletList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+}
+
+.bulletItem {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--color-on-surface-variant);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.bulletItem::before {
+  content: "-";
+  color: var(--color-primary);
+  flex-shrink: 0;
+  font-weight: 700;
+}
+
+/* ── Education list ── */
+.educationList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.educationItem {
+  /* each education entry */
+}
+
+.eduDegree {
+  font-family: var(--font-headline);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.eduInstitution {
+  font-size: 13px;
+  color: var(--color-on-surface-muted);
+  margin-top: 3px;
+}
+
+/* ── Certifications list ── */
+.certList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.certItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .profileGrid {
+    grid-template-columns: 1fr;
+  }
+  .fullWidth {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+}

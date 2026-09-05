@@ -1,0 +1,195 @@
+/* ── Layout ── */
+.main {
+  margin-left: 240px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-6);
+  margin-bottom: var(--space-7);
+}
+
+/* ── Recommendations Section ── */
+.recommendSection {
+  margin-bottom: var(--space-7);
+  background: linear-gradient(135deg, rgba(192,57,43,0.04) 0%, var(--color-surface) 100%);
+  border: 1px solid rgba(192,57,43,0.15);
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.recommendHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.recommendGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.recommendCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  border-left: 3px solid var(--color-primary) !important;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.recommendCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.rankBadge {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  font-family: var(--font-headline);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-primary);
+  background: rgba(192,57,43,0.08);
+  border: 1px solid rgba(192,57,43,0.2);
+  border-radius: 100px;
+  padding: 2px 8px;
+}
+
+.recommendReason {
+  font-size: 12px;
+  color: var(--color-on-surface-muted);
+  line-height: 1.5;
+  margin-top: var(--space-1);
+}
+
+/* ── All Templates Label ── */
+.allTemplatesLabel {
+  margin-bottom: var(--space-5);
+}
+
+/* ── Templates Grid ── */
+.templatesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+}
+
+.templateCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.templateCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.templateName {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  line-height: 1.2;
+  margin: var(--space-1) 0;
+}
+
+.badgeRow {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin: var(--space-1) 0;
+}
+
+/* ── ATS / Complex Badges ── */
+.atsTag {
+  background: var(--color-success-bg) !important;
+  border-color: rgba(46, 125, 50, 0.25) !important;
+  color: var(--color-success) !important;
+  font-family: var(--font-headline);
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em;
+}
+
+.complexTag {
+  background: var(--color-warning-bg) !important;
+  border-color: rgba(249, 168, 37, 0.25) !important;
+  color: #b45309 !important;
+  font-family: var(--font-headline);
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em;
+}
+
+.templateAudience {
+  font-size: 13px;
+  color: var(--color-on-surface-muted);
+  line-height: 1.5;
+  margin-top: var(--space-1);
+}
+
+.templateDesc {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.55;
+}
+
+.viewBtn {
+  margin-top: auto;
+  align-self: flex-start;
+  border-color: var(--color-border) !important;
+}
+
+/* ── States ── */
+.loadingState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) 0;
+}
+
+.errorCard {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--space-5);
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-12) var(--space-8);
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .templatesGrid,
+  .recommendGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .templatesGrid,
+  .recommendGrid {
+    grid-template-columns: 1fr;
+  }
+}
